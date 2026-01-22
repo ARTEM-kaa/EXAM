@@ -54,6 +54,8 @@ services:
     container_name: students_nginx
     ports:
       - "80:80"
+    volumes:
+      - ./staticfiles:/app/staticfiles:ro
     depends_on:
       web:
         condition: service_healthy
