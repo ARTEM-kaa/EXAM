@@ -2,6 +2,12 @@ Build and start containers:
 ```bash
 docker-compose up --build
 docker compose down -v
+
+# Остановить все контейнеры
+docker stop $(docker ps -aq)
+
+# Удалить все контейнеры
+docker rm $(docker ps -aq)
 ```
 
 Посмотреть порт в настройках постгреса:
@@ -187,4 +193,5 @@ echo "━━━━━━━━━━━━━━━━━━━━━━━━�
 └── requirements.txt   # Python dependencies
 
 ```
+
 
