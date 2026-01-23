@@ -63,7 +63,7 @@ for counter in RequestCounter.objects.all():
 python manage.py makemigrations
 python manage.py migrate
 python manage.py runserver
-http://127.0.0.1:8000/
+http://127.0.0.1/
 ```
 
 ```bash
@@ -187,3 +187,4 @@ echo "━━━━━━━━━━━━━━━━━━━━━━━━�
 └── requirements.txt   # Python dependencies
 
 ```
+
