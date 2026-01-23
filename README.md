@@ -1,6 +1,7 @@
 Build and start containers:
 ```bash
 docker-compose up --build
+docker compose down -v
 ```
 
 Посмотреть порт в настройках постгреса:
@@ -184,4 +185,5 @@ echo "━━━━━━━━━━━━━━━━━━━━━━━━�
 ├── Dockerfile         # Web container definition
 ├── docker-compose.yml # Docker Compose configuration
 └── requirements.txt   # Python dependencies
+
 ```
